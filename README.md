@@ -14,20 +14,19 @@ en PHP — mon tout premier projet PHP.
 
 ## 🛠️ Comment le lancer en local
 
-1. Assurez-vous que PHP est installé sur votre machine
-2. Clonez ce dépôt :
-git clone https://github.com/TobiasAngl/contact-form.git
-3. Naviguez dans le dossier du projet et démarrez le serveur PHP :
-php -S localhost:8000
+1. Assurez-vous que PHP est installé sur votre machine.
+2. Clonez ce dépôt: git clone https://github.com/TobiasAngl/contact-form.git
+3. Naviguez dans le dossier du projet et démarrez le serveur PHP: php -S localhost:8000
 4. Ouvrez votre navigateur à `http://localhost:8000`
 
 
 ## 📚 Ce que j'ai appris
 
-- Les bases de PHP — variables, tableaux, structures de contrôle
-- La gestion des données de formulaire avec `$_POST`
-- La validation et la sécurisation des entrées utilisateur
-- Le workflow Git — branches, commits, pull requests
+- Les bases de PHP — variables, tableaux, structures de contrôle.
+- La gestion des données de formulaire avec `$_POST`.
+- La validation et la sécurisation des entrées utilisateur.
+- Une première base de scripting en JavaScript.
+- Le workflow Git — branches, commits, pull requests.
 
 
 ## 🤖 Note sur l'assistance par IA
@@ -44,4 +43,4 @@ interrogations de manière directe. Chaque ligne de code a
 
 ## 👨‍💻 Auteur
 
-Tobias Anglio — Développeur Web Junior en formation
+Tobias Anglio — Développeur Web Junior en formation.
