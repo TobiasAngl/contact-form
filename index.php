@@ -1,3 +1,4 @@
+<?php ini_set('display_errors', 1); error_reporting(E_ALL); ?>
 <?php
 $name = "";
 $email = "";
@@ -71,10 +72,27 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <input type="email" id="email" name="email" value="<?php echo $email; ?>" placeholder="Your email">
 
             <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Your message"><?php echo $message; ?></textarea>
+            <textarea id="message" name="message" rows="5" placeholder="Your message" maxlength="500"><?php echo $message; ?></textarea>
+            <small id="counter">500 characters remaining.</small>
 
             <button type="submit">Send Message</button>
         </form>
     </div>
+<script>
+    const textarea = document.getElementById("message")
+    const counter = document.getElementById("counter")
+
+    textarea.addEventListener("input", function() {
+        const remaining = 500 - textarea.value.length;
+        counter.textContent = remaining + " characters remaining.";
+
+        if (remaining < 50) {
+            counter.style.color = "red";
+} else {
+    counter.style.color = "gray";
+}
+        }
+);
+</script>
 </body>
 </html>
