@@ -1,7 +1,7 @@
 # 📬 Formulaire de Contact PHP
 
 Un formulaire de contact simple mais entièrement fonctionnel
-en PHP — mon tout premier projet PHP.
+en PHP — mon tout premier projet avec ces outils.
 
 
 ## 🚀 Fonctionnalités
